@@ -2,6 +2,7 @@ name: Python integration checks
 on:
   push:
     branches: [main, 'feature/**']
+    tags: ['*']
   pull_request:
 jobs:
   tests:
@@ -11,6 +12,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Check manifest version matches release tag
+        if: github.ref_type == 'tag'
+        run: |
+          manifest_version=$(python -c "import json; print(json.load(open('custom_components/haier_smartair2/manifest.json'))['version'])")
+          if [ "$manifest_version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match manifest.json version $manifest_version"
+            exit 1
+          fi
       - name: Install test dependencies
         run: python -m pip install -r requirements-dev.txt
       - name: Check source compiles
