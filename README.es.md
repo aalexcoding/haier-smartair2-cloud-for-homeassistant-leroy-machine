@@ -43,12 +43,6 @@ Detalles en [COMPATIBILITY.md](COMPATIBILITY.md). No se garantiza que todos los 
 [![Abre tu instancia de Home Assistant y muestra este repositorio en el Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=aalexcoding&repository=haier-smartair2-cloud-for-homeassistant-leroy-machine&category=integration)
 
 1. Pulsa el botón anterior, o abre el **Marketplace** (HACS) en Home Assistant y busca **Haier SmartAir2 (V3 cloud support)**.
-   - Mientras el repositorio no esté incluido en el catálogo por defecto de HACS, añádelo antes como **repositorio personalizado** (menú de tres puntos → **Repositorios personalizados**), tipo **Integration**:
-
-     ```text
-     https://github.com/aalexcoding/haier-smartair2-cloud-for-homeassistant-leroy-machine
-     ```
-
 2. Descarga la integración.
 3. Reinicia Home Assistant.
 

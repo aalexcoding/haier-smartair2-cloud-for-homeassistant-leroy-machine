@@ -1,7 +1,7 @@
 # Haier SmartAir2 for Home Assistant — V3 Cloud Extended
 
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Custom%20Integration-41BDF5?logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
-[![HACS](https://img.shields.io/badge/HACS-Custom%20Repository-41BDF5)](https://hacs.xyz/)
+[![HACS](https://img.shields.io/badge/HACS-Default-41BDF5)](https://hacs.xyz/)
 [![HACS validation](https://github.com/aalexcoding/haier-smartair2-cloud-for-homeassistant-leroy-machine/actions/workflows/hacs.yaml/badge.svg)](https://github.com/aalexcoding/haier-smartair2-cloud-for-homeassistant-leroy-machine/actions/workflows/hacs.yaml)
 [![hassfest](https://github.com/aalexcoding/haier-smartair2-cloud-for-homeassistant-leroy-machine/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/aalexcoding/haier-smartair2-cloud-for-homeassistant-leroy-machine/actions/workflows/hassfest.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -69,12 +69,6 @@ The extra switches are separate Home Assistant entities; they do **not** automat
 
 1. Click the button above, or open the **Marketplace** (HACS) in Home Assistant and search for **Haier SmartAir2 (V3 cloud support)**.
    - The button uses the `marketplace_repository` My Home Assistant redirect introduced in Home Assistant 2026.11; older installations are redirected to HACS.
-   - Until this repository is accepted into the default HACS catalog, add it first as a **custom repository** (three-dot menu → **Custom repositories**) with type **Integration**:
-
-     ```text
-     https://github.com/aalexcoding/haier-smartair2-cloud-for-homeassistant-leroy-machine
-     ```
-
 2. Download the integration.
 3. Restart Home Assistant.
 4. Continue with [Configuration](#configuration).
